@@ -1,0 +1,220 @@
+{
+  "name": "N15",
+  "seed": 90225,
+  "map_size": [
+    100,
+    100
+  ],
+  "hub": {
+    "xy": [
+      48,
+      48
+    ]
+  },
+  "destinations": [
+    {
+      "id": 1,
+      "xy": [
+        7,
+        63
+      ],
+      "recharge": true
+    },
+    {
+      "id": 2,
+      "xy": [
+        21,
+        51
+      ],
+      "recharge": true
+    },
+    {
+      "id": 3,
+      "xy": [
+        40,
+        82
+      ],
+      "recharge": true
+    },
+    {
+      "id": 4,
+      "xy": [
+        93,
+        47
+      ],
+      "recharge": false
+    },
+    {
+      "id": 5,
+      "xy": [
+        26,
+        24
+      ],
+      "recharge": true
+    },
+    {
+      "id": 6,
+      "xy": [
+        25,
+        65
+      ],
+      "recharge": true
+    },
+    {
+      "id": 7,
+      "xy": [
+        79,
+        44
+      ],
+      "recharge": true
+    },
+    {
+      "id": 8,
+      "xy": [
+        86,
+        12
+      ],
+      "recharge": false
+    },
+    {
+      "id": 9,
+      "xy": [
+        22,
+        84
+      ],
+      "recharge": true
+    },
+    {
+      "id": 10,
+      "xy": [
+        23,
+        91
+      ],
+      "recharge": true
+    },
+    {
+      "id": 11,
+      "xy": [
+        50,
+        82
+      ],
+      "recharge": true
+    },
+    {
+      "id": 12,
+      "xy": [
+        11,
+        95
+      ],
+      "recharge": false
+    },
+    {
+      "id": 13,
+      "xy": [
+        51,
+        50
+      ],
+      "recharge": true
+    },
+    {
+      "id": 14,
+      "xy": [
+        42,
+        39
+      ],
+      "recharge": true
+    },
+    {
+      "id": 15,
+      "xy": [
+        48,
+        71
+      ],
+      "recharge": true
+    }
+  ],
+  "no_fly": [
+    [
+      [
+        20,
+        28
+      ],
+      [
+        33,
+        28
+      ],
+      [
+        33,
+        48
+      ],
+      [
+        20,
+        48
+      ]
+    ],
+    [
+      [
+        53,
+        12
+      ],
+      [
+        69,
+        12
+      ],
+      [
+        69,
+        27
+      ],
+      [
+        53,
+        27
+      ]
+    ],
+    [
+      [
+        58,
+        58
+      ],
+      [
+        75,
+        58
+      ],
+      [
+        75,
+        74
+      ],
+      [
+        58,
+        74
+      ]
+    ]
+  ],
+  "sensitive": [
+    {
+      "center": [
+        18,
+        68
+      ],
+      "radius": 17,
+      "weight": 1.4
+    },
+    {
+      "center": [
+        49,
+        43
+      ],
+      "radius": 15,
+      "weight": 2.0
+    },
+    {
+      "center": [
+        83,
+        35
+      ],
+      "radius": 13,
+      "weight": 1.8
+    }
+  ],
+  "battery_capacity": 190,
+  "wind_x": 0.15
+}

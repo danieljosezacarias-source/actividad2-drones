@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+results_N10/
+results_exact/
+
+.venv/
+__pycache__/
+results_local/
+*.pyc

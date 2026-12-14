@@ -1,0 +1,300 @@
+{
+  "name": "N25",
+  "seed": 90235,
+  "map_size": [
+    100,
+    100
+  ],
+  "hub": {
+    "xy": [
+      48,
+      48
+    ]
+  },
+  "destinations": [
+    {
+      "id": 1,
+      "xy": [
+        16,
+        41
+      ],
+      "recharge": true
+    },
+    {
+      "id": 2,
+      "xy": [
+        68,
+        90
+      ],
+      "recharge": true
+    },
+    {
+      "id": 3,
+      "xy": [
+        15,
+        72
+      ],
+      "recharge": true
+    },
+    {
+      "id": 4,
+      "xy": [
+        15,
+        7
+      ],
+      "recharge": false
+    },
+    {
+      "id": 5,
+      "xy": [
+        60,
+        9
+      ],
+      "recharge": true
+    },
+    {
+      "id": 6,
+      "xy": [
+        71,
+        41
+      ],
+      "recharge": true
+    },
+    {
+      "id": 7,
+      "xy": [
+        6,
+        61
+      ],
+      "recharge": true
+    },
+    {
+      "id": 8,
+      "xy": [
+        37,
+        16
+      ],
+      "recharge": false
+    },
+    {
+      "id": 9,
+      "xy": [
+        49,
+        22
+      ],
+      "recharge": true
+    },
+    {
+      "id": 10,
+      "xy": [
+        79,
+        93
+      ],
+      "recharge": true
+    },
+    {
+      "id": 11,
+      "xy": [
+        75,
+        25
+      ],
+      "recharge": true
+    },
+    {
+      "id": 12,
+      "xy": [
+        72,
+        42
+      ],
+      "recharge": false
+    },
+    {
+      "id": 13,
+      "xy": [
+        77,
+        89
+      ],
+      "recharge": true
+    },
+    {
+      "id": 14,
+      "xy": [
+        46,
+        36
+      ],
+      "recharge": true
+    },
+    {
+      "id": 15,
+      "xy": [
+        51,
+        18
+      ],
+      "recharge": true
+    },
+    {
+      "id": 16,
+      "xy": [
+        73,
+        19
+      ],
+      "recharge": false
+    },
+    {
+      "id": 17,
+      "xy": [
+        35,
+        87
+      ],
+      "recharge": true
+    },
+    {
+      "id": 18,
+      "xy": [
+        81,
+        56
+      ],
+      "recharge": true
+    },
+    {
+      "id": 19,
+      "xy": [
+        16,
+        88
+      ],
+      "recharge": true
+    },
+    {
+      "id": 20,
+      "xy": [
+        93,
+        87
+      ],
+      "recharge": false
+    },
+    {
+      "id": 21,
+      "xy": [
+        73,
+        80
+      ],
+      "recharge": true
+    },
+    {
+      "id": 22,
+      "xy": [
+        44,
+        55
+      ],
+      "recharge": true
+    },
+    {
+      "id": 23,
+      "xy": [
+        10,
+        34
+      ],
+      "recharge": true
+    },
+    {
+      "id": 24,
+      "xy": [
+        20,
+        74
+      ],
+      "recharge": false
+    },
+    {
+      "id": 25,
+      "xy": [
+        89,
+        20
+      ],
+      "recharge": true
+    }
+  ],
+  "no_fly": [
+    [
+      [
+        20,
+        28
+      ],
+      [
+        33,
+        28
+      ],
+      [
+        33,
+        48
+      ],
+      [
+        20,
+        48
+      ]
+    ],
+    [
+      [
+        53,
+        12
+      ],
+      [
+        69,
+        12
+      ],
+      [
+        69,
+        27
+      ],
+      [
+        53,
+        27
+      ]
+    ],
+    [
+      [
+        58,
+        58
+      ],
+      [
+        75,
+        58
+      ],
+      [
+        75,
+        74
+      ],
+      [
+        58,
+        74
+      ]
+    ]
+  ],
+  "sensitive": [
+    {
+      "center": [
+        18,
+        68
+      ],
+      "radius": 17,
+      "weight": 1.4
+    },
+    {
+      "center": [
+        49,
+        43
+      ],
+      "radius": 15,
+      "weight": 2.0
+    },
+    {
+      "center": [
+        83,
+        35
+      ],
+      "radius": 13,
+      "weight": 1.8
+    }
+  ],
+  "battery_capacity": 190,
+  "wind_x": 0.15
+}

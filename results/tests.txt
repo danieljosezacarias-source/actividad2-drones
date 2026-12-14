@@ -1,0 +1,18 @@
+test_all_methods_and_seed (test_audit.AuditTests.test_all_methods_and_seed) ... ok
+test_exact_multiple_maps (test_audit.AuditTests.test_exact_multiple_maps) ... ok
+test_generated_and_reproducible (test_audit.AuditTests.test_generated_and_reproducible) ... ok
+test_hv_empty_and_overlap (test_audit.AuditTests.test_hv_empty_and_overlap) ... ok
+test_infeasible_and_invalid_order (test_audit.AuditTests.test_infeasible_and_invalid_order) ... ok
+test_invalid_risk (test_audit.AuditTests.test_invalid_risk) ... ok
+test_pareto (test_audit.AuditTests.test_pareto) ... ok
+test_exact_against_exhaustive (test_project.Tests.test_exact_against_exhaustive) ... ok
+test_exposure (test_project.Tests.test_exposure) ... ok
+test_intersections (test_project.Tests.test_intersections) ... ok
+test_metrics (test_project.Tests.test_metrics) ... ok
+test_no_fly_paths (test_project.Tests.test_no_fly_paths) ... ok
+test_recharge_greedy_against_all_subsets (test_project.Tests.test_recharge_greedy_against_all_subsets) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.500s
+
+OK
